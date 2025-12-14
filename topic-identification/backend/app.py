@@ -9,7 +9,7 @@ from preprocess import TextPreprocessor
 app = Flask(__name__)
 CORS(app)
 
-# Global variables for models
+
 models = {}
 preprocessor = TextPreprocessor()
 
